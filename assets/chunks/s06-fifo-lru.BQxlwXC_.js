@@ -1,0 +1,1 @@
+const s="/advanced-arch/assets/s06-hai-chuong-trinh.BVCGbomy.svg",a="/advanced-arch/assets/s06-tlb-page-fault.tSFKYa7i.svg",t="/advanced-arch/assets/s06-fifo-lru.4rhsNU9J.svg";export{s as _,a,t as b};
