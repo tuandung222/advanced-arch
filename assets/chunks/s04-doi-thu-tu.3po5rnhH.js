@@ -1,1 +1,1 @@
-const s="/advanced-arch/assets/s04-khong-forwarding.BP7KxN4Z.svg",a="/advanced-arch/assets/s04-co-forwarding.BiHKVRx7.svg",o="/advanced-arch/assets/s04-doi-thu-tu.BOXZ8ADy.svg";export{s as _,a,o as b};
+const s="/advanced-system-architecture-vi/assets/s04-khong-forwarding.BP7KxN4Z.svg",a="/advanced-system-architecture-vi/assets/s04-co-forwarding.BiHKVRx7.svg",o="/advanced-system-architecture-vi/assets/s04-doi-thu-tu.BOXZ8ADy.svg";export{s as _,a,o as b};
